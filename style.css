@@ -1261,11 +1261,18 @@ footer {
   .hero-actions {
     justify-content: center;
   }
-  .values-grid, .courses-panel.active, .calc-grid, .faculty-grid, .admission-grid {
+  .hero-title {
+    font-size: 2.75rem;
+  }
+  .values-grid, .courses-panel.active, .faculty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .calc-grid, .admission-grid {
     grid-template-columns: 1fr;
   }
   .vision-mission-split {
     grid-template-columns: 1fr;
+    gap: 2rem;
   }
   .calc-card, .invoice-card {
     position: static;
@@ -1274,11 +1281,33 @@ footer {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
-  .logo-display-card {
+  .logo-display-card, .admission-form-card, .calc-card, .invoice-card, .vision-box, .mission-box {
     padding: 2rem;
   }
+  section {
+    padding: 3.5rem 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .values-grid, .courses-panel.active, .faculty-grid {
+    grid-template-columns: 1fr;
+  }
   .hero-title {
-    font-size: 2.75rem;
+    font-size: 2.25rem;
+  }
+  .hero-calligraphy {
+    font-size: clamp(1.1rem, 4vw, 1.5rem);
+  }
+  .vision-box .calligraphy-verse {
+    font-size: clamp(1.3rem, 5vw, 2rem);
+  }
+  .logo-display-card {
+    padding: 1.5rem;
+  }
+  .logo-display-card svg {
+    width: 90px;
+    height: 90px;
   }
 }
 
@@ -1289,10 +1318,30 @@ footer {
   .admission-form .form-group.full-width, .form-submit-row {
     grid-column: span 1;
   }
-  .hero-title {
-    font-size: 2.25rem;
+  .nav-link-text {
+    display: none;
   }
   nav ul {
-    display: none; /* In a full product we would add a hamburger, but for landing mock it's simplified */
+    gap: 0.5rem;
+  }
+  .admission-form-card, .calc-card, .invoice-card, .vision-box, .mission-box {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .logo-title {
+    font-size: 1.05rem;
+  }
+  .logo-subtitle {
+    letter-spacing: 1.5px;
+    font-size: 0.6rem;
+  }
+  header .btn-primary {
+    padding: 0.4rem 0.85rem;
+    font-size: 0.75rem;
+  }
+  .hero-title {
+    font-size: 1.85rem;
   }
 }
